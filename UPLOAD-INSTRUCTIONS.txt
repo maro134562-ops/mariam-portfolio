@@ -1,0 +1,17 @@
+MARIAM PORTFOLIO CASE STUDY FIX
+
+Upload these files to the ROOT of your existing GitHub repository:
+- index.html (replace the existing file)
+- case-study.css (new file)
+- lawha.html (new file)
+- aura.html (new file)
+- pockety.html (new file)
+
+Do NOT upload this folder as a nested folder.
+Do NOT delete or replace your existing styles.css, script.js, or assets folder.
+
+The updated homepage fixes the Aura image paths and replaces the three mailto case-study links with:
+lawha.html, aura.html, pockety.html
+
+The case study pages use the existing images in assets/:
+profile.png, lawha.png, aura-landing.png, aura-mobile.png, aura-dashboard.png, pockety.png
