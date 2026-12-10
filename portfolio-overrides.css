@@ -1,0 +1,55 @@
+/* Portfolio project-card interaction and clearer case-study CTA */
+.project-card-link{
+  display:block;
+  color:inherit;
+  text-decoration:none;
+  cursor:pointer;
+  transition:transform .22s ease, box-shadow .22s ease;
+}
+.project-card-link:hover,
+.project-card-link:focus-visible{
+  transform:translateY(-5px);
+  box-shadow:0 14px 30px rgba(20,7,12,.22);
+  outline:none;
+}
+.project-card-link:focus-visible{
+  outline:3px solid #d8b77e;
+  outline-offset:4px;
+}
+.project-card-link .project-image img{
+  transition:transform .35s ease;
+}
+.project-card-link:hover .project-image img{
+  transform:scale(1.035);
+}
+.project-card-link .case-study-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:14px;
+  margin-top:2px;
+  padding:10px 14px;
+  background:#4b1825;
+  color:#fffaf4;
+  border:1px solid #4b1825;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.035em;
+  text-decoration:none;
+  transition:background .2s ease,color .2s ease;
+}
+.project-card-link:hover .case-study-cta,
+.project-card-link:focus-visible .case-study-cta{
+  background:#a7834d;
+  border-color:#a7834d;
+  color:#fff;
+}
+.project-card-link .case-study-cta span{
+  font-size:14px;
+}
+.project-card-link .project-info{
+  min-height:220px;
+}
+@media(max-width:600px){
+  .project-card-link .project-info{min-height:0}
+  .project-card-link .case-study-cta{font-size:12px;padding:11px 15px}
+}

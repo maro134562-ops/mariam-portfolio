@@ -1,17 +1,38 @@
-MARIAM PORTFOLIO CASE STUDY FIX
+MARIAM PORTFOLIO — COMPLETE UPDATE
 
-Upload these files to the ROOT of your existing GitHub repository:
-- index.html (replace the existing file)
-- case-study.css (new file)
-- lawha.html (new file)
-- aura.html (new file)
-- pockety.html (new file)
+Upload these files into the existing GitHub repository.
 
-Do NOT upload this folder as a nested folder.
-Do NOT delete or replace your existing styles.css, script.js, or assets folder.
+A) REPLACE these existing files at the repository ROOT:
+- index.html
+- lawha.html
+- aura.html
+- pockety.html
+- case-study.css
 
-The updated homepage fixes the Aura image paths and replaces the three mailto case-study links with:
-lawha.html, aura.html, pockety.html
+B) ADD these new files at the repository ROOT:
+- portfolio-overrides.css
 
-The case study pages use the existing images in assets/:
-profile.png, lawha.png, aura-landing.png, aura-mobile.png, aura-dashboard.png, pockety.png
+C) ADD these six image files inside the EXISTING assets folder:
+- aura-selected-work.png
+- lawha-additional-screens.png
+- aura-booking-flow.png
+- aura-landing-dashboard.png
+- pockety-arabic-rtl.png
+- pockety-english-ltr.png
+
+IMPORTANT:
+- Do not delete the existing assets folder.
+- Do not replace styles.css or script.js.
+- Do not upload this ZIP itself to GitHub.
+- Upload the HTML/CSS files to the repository root (same level as index.html).
+- Upload the six PNG files inside assets/ (open the existing assets folder first).
+
+What this update does:
+1) Uses the new Aura collage in Selected Works.
+2) Adds Lawha Additional App Screens with the new supplied image.
+3) Adds Aura Booking Flow with the supplied booking image.
+4) Adds Aura Landing Page & Dashboard with the supplied combined image.
+5) Splits Pockety into separate Arabic RTL and English LTR sections with their respective supplied images.
+6) Makes each Selected Works project card clickable and makes the View Case Study CTA more visible.
+
+Keep the existing home page design, styles.css, script.js, profile image, and original project images.
